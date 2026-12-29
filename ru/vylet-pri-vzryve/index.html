@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>GTA 5 вылетает при взрыве машины из мода | O1</title>
+<meta name="description" content="Как проверить коллизии YFT, испытать исправленный dlc.rpf и вернуть оригинал. Результаты тестов на «Панцире» и КамАЗе-6350 в сюжетном режиме GTA V Legacy.">
+<link rel="canonical" href="https://egoark-000.github.io/GTA-V-O1-Collision-Patcher/ru/vylet-pri-vzryve/">
+<link rel="alternate" hreflang="en" href="https://egoark-000.github.io/GTA-V-O1-Collision-Patcher/vehicle-explosion-crash/">
+<link rel="alternate" hreflang="ru" href="https://egoark-000.github.io/GTA-V-O1-Collision-Patcher/ru/vylet-pri-vzryve/">
+<link rel="alternate" hreflang="x-default" href="https://egoark-000.github.io/GTA-V-O1-Collision-Patcher/vehicle-explosion-crash/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="GTA 5 вылетает при взрыве машины из мода | O1">
+<meta property="og:description" content="Как проверить коллизии YFT, испытать исправленный dlc.rpf и вернуть оригинал. Результаты тестов на «Панцире» и КамАЗе-6350 в сюжетном режиме GTA V Legacy.">
+<meta property="og:url" content="https://egoark-000.github.io/GTA-V-O1-Collision-Patcher/ru/vylet-pri-vzryve/">
+<meta property="og:image" content="https://egoark-000.github.io/GTA-V-O1-Collision-Patcher/assets/preview-ru.png">
+<meta property="og:image:alt" content="O1 Collision Patcher 1.4.0 · GTA V Legacy">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f8;color:#142941;font:17px/1.58 system-ui,sans-serif}header{background:#10283b;color:#fff}nav,main{width:min(754px,90%);margin:auto}nav,footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;padding:20px 0;font-weight:650}nav a{color:white}nav a:first-child{text-decoration:none}a{color:#006e65;text-underline-offset:3px}main{padding:40px 0}small{color:#006e65;font-weight:700;letter-spacing:.08em}h1,h2{line-height:1.16;letter-spacing:-.03em;text-wrap:balance}h1{font-size:clamp(30px,5vw,43px);margin:14px 0 20px}h2{font-size:24px;margin-top:34px}a.btn{display:inline-block;background:#006e65;color:white;padding:11px 20px;border-radius:9px;text-decoration:none;font-weight:650}a.btn:hover{background:#005e56}li{margin:10px 0}ol{padding-left:1.4em}code{font-size:.92em;overflow-wrap:anywhere}table{width:100%;border-spacing:0;border:1px solid #d7e1e6;background:white;border-radius:12px;overflow:hidden;font-size:clamp(13px,2.1vw,16px)}td,th{padding:clamp(6px,1.6vw,14px);text-align:left}th{background:#e7f6f1}tr+tr td{border-top:1px solid #d7e1e6}footer{margin-top:32px;border-top:1px solid #d7e1e6;font-size:15px}p,li{overflow-wrap:anywhere}
+</style></head>
+<body><header><nav><a href="https://egoark-000.github.io/GTA-V-O1-Collision-Patcher/">O1 Collision Patcher</a><a href="https://egoark-000.github.io/GTA-V-O1-Collision-Patcher/vehicle-explosion-crash/" lang="en">English</a></nav></header>
+<main><small>GTA V LEGACY · СЮЖЕТНЫЙ РЕЖИМ</small>
+<h1>GTA 5 вылетает при взрыве машины из мода. Что проверить?</h1>
+<p>Если транспорт появляется, ездит и удаляется через трейнер, но при взрыве игра закрывается, проверьте коллизии в моделях YFT. Такой вылет бывает и у техники без собственного оружия.</p>
+<a class="btn" href="https://egoark-000.github.io/GTA-V-O1-Collision-Patcher/">Проверить мод в O1 →</a>
+<h2>Как проверить один мод</h2>
+<ol><li>Закройте GTA V. Скопируйте всю папку мода за пределы каталога игры.</li>
+<li>Откройте O1 в Chrome или Edge и выберите русский язык. Если вы меняли мод, укажите установленный <code>dlc.rpf</code>. Для исходной версии подойдёт ZIP. Запустите проверку без исправления. Файлы обрабатываются на вашем устройстве.</li>
+<li>Если O1 найдёт пустые списки, исправьте архив и сохраните копию. Замените только одноимённый файл. Архив <code>vehicles.rpf</code> находится внутри DLC и не может заменить <code>dlc.rpf</code>.</li>
+<li>Повторите тот же сценарий с тем же способом спавна. Обратите внимание на столкновения и обломки. Если появились проблемы, закройте игру и верните резервную копию.</li></ol>
+<h2>Как понимать результат</h2>
+<p>В модели коллизии могут храниться восемь списков индексов вершин, по одному на каждый октант. O1 пересобирает такие таблицы в поддерживаемых YFT. Пустой список имеет смысл проверять при повторяющемся вылете. Он встречается и в стабильных моделях.</p>
+<p>Если проверка ничего не нашла, посмотрите, нет ли пропущенных файлов. Если O1 не смог обработать архив, сохраните оригинал. Вылеты при запуске или спавне и зависания после возрождения требуют отдельной диагностики.</p>
+<h2>Результаты испытаний на «Панцире» и КамАЗе-6350</h2>
+<p>В GTA V Legacy 1.0.3889.0 оба исходных мода вызвали вылет при первой попытке уничтожения. В таблице приведены одиночные испытания после применения O1 и возврата оригиналов.</p>
+<table><thead><tr><th>Модель</th><th>С O1</th><th>Возврат оригинала</th></tr></thead><tbody>
+<tr><td>Панцирь</td><td>24 без вылета</td><td>Вылет на первой</td></tr>
+<tr><td>КамАЗ-6350</td><td>18 без вылета</td><td>Вылет на второй</td></tr></tbody></table>
+<p>Ещё 12 исправленных «Панцирей» взорвались без вылета в четырёх цепных реакциях. Эти результаты относятся к двум моделям на одной сборке. На GTA V Enhanced метод не проверяли.</p>
+<footer><a href="https://github.com/Egoark-000/GTA-V-O1-Collision-Patcher/blob/main/TESTING.md">Методика тестов (EN)</a><a href="https://github.com/Egoark-000/GTA-V-O1-Collision-Patcher/issues/new?template=vehicle.md">Сообщить о результате</a><a href="https://egoark-000.github.io/GTA-V-O1-Collision-Patcher/">Открыть O1 →</a></footer>
+</main></body></html>

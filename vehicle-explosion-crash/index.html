@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>GTA 5 crashes when an add-on vehicle explodes | O1</title>
+<meta name="description" content="How to check YFT collision data, test a repaired dlc.rpf and undo the change. See the Pantsir and KamAZ 6350 tests in GTA V Legacy Story Mode.">
+<link rel="canonical" href="https://egoark-000.github.io/GTA-V-O1-Collision-Patcher/vehicle-explosion-crash/">
+<link rel="alternate" hreflang="en" href="https://egoark-000.github.io/GTA-V-O1-Collision-Patcher/vehicle-explosion-crash/">
+<link rel="alternate" hreflang="ru" href="https://egoark-000.github.io/GTA-V-O1-Collision-Patcher/ru/vylet-pri-vzryve/">
+<link rel="alternate" hreflang="x-default" href="https://egoark-000.github.io/GTA-V-O1-Collision-Patcher/vehicle-explosion-crash/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="GTA 5 crashes when an add-on vehicle explodes | O1">
+<meta property="og:description" content="How to check YFT collision data, test a repaired dlc.rpf and undo the change. See the Pantsir and KamAZ 6350 tests in GTA V Legacy Story Mode.">
+<meta property="og:url" content="https://egoark-000.github.io/GTA-V-O1-Collision-Patcher/vehicle-explosion-crash/">
+<meta property="og:image" content="https://egoark-000.github.io/GTA-V-O1-Collision-Patcher/assets/preview-en.png">
+<meta property="og:image:alt" content="O1 Collision Patcher 1.4.0 · GTA V Legacy">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f8;color:#142941;font:17px/1.58 system-ui,sans-serif}header{background:#10283b;color:#fff}nav,main{width:min(754px,90%);margin:auto}nav,footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;padding:20px 0;font-weight:650}nav a{color:white}nav a:first-child{text-decoration:none}a{color:#006e65;text-underline-offset:3px}main{padding:40px 0}small{color:#006e65;font-weight:700;letter-spacing:.08em}h1,h2{line-height:1.16;letter-spacing:-.03em;text-wrap:balance}h1{font-size:clamp(30px,5vw,43px);margin:14px 0 20px}h2{font-size:24px;margin-top:34px}a.btn{display:inline-block;background:#006e65;color:white;padding:11px 20px;border-radius:9px;text-decoration:none;font-weight:650}a.btn:hover{background:#005e56}li{margin:10px 0}ol{padding-left:1.4em}code{font-size:.92em;overflow-wrap:anywhere}table{width:100%;border-spacing:0;border:1px solid #d7e1e6;background:white;border-radius:12px;overflow:hidden;font-size:clamp(13px,2.1vw,16px)}td,th{padding:clamp(6px,1.6vw,14px);text-align:left}th{background:#e7f6f1}tr+tr td{border-top:1px solid #d7e1e6}footer{margin-top:32px;border-top:1px solid #d7e1e6;font-size:15px}p,li{overflow-wrap:anywhere}
+</style></head>
+<body><header><nav><a href="https://egoark-000.github.io/GTA-V-O1-Collision-Patcher/">O1 Collision Patcher</a><a href="https://egoark-000.github.io/GTA-V-O1-Collision-Patcher/ru/vylet-pri-vzryve/" lang="ru">Русский</a></nav></header>
+<main><small>GTA V LEGACY · STORY MODE</small>
+<h1>GTA 5 crashes when a modded vehicle explodes. What can I check?</h1>
+<p>If you can spawn and drive a vehicle and delete it with a trainer, but the game closes when it explodes, check the collision data in its YFT models. This can affect vehicles without custom weapons too.</p>
+<a class="btn" href="https://egoark-000.github.io/GTA-V-O1-Collision-Patcher/">Scan a vehicle with O1 →</a>
+<h2>How to test one add-on</h2>
+<ol><li>Close GTA V. Back up the entire add-on folder outside the game directory.</li>
+<li>Open O1 in Chrome or Edge. Choose the installed <code>dlc.rpf</code> if you have edited the vehicle, or use the original ZIP. Select <strong>Scan only</strong>. Files stay on your device.</li>
+<li>If O1 finds empty lists, repair the affected archive and save the copy. Replace only the matching file. A <code>vehicles.rpf</code> goes inside the DLC and must never replace <code>dlc.rpf</code>.</li>
+<li>Repeat the same test using the same spawn method. Check collisions and debris. If anything gets worse, close the game and restore your backup.</li></ol>
+<h2>What the scan means</h2>
+<p>A collision mesh can store eight lists of vertex indices, one per octant. O1 can rebuild these tables in supported YFT files. An empty list is a reason to investigate a reproducible crash. Stable vehicles can have empty lists too.</p>
+<p>If the scan is clean, check for skipped files. Keep the original if O1 cannot process it. Crashes at startup or spawn and freezes after respawn need separate diagnosis.</p>
+<h2>Pantsir and KamAZ 6350 test results</h2>
+<p>In GTA V Legacy 1.0.3889.0, both original add-ons crashed on the first destruction attempt. Here are the single-vehicle tests with O1 and after restoring the originals.</p>
+<table><thead><tr><th>Vehicle</th><th>With O1</th><th>Original restored</th></tr></thead><tbody>
+<tr><td>Pantsir</td><td>24 destroyed, no crash</td><td>Crash on first</td></tr>
+<tr><td>KamAZ 6350</td><td>18 destroyed, no crash</td><td>Crash on second</td></tr></tbody></table>
+<p>Four chain reactions destroyed another 12 patched Pantsirs without a crash. These tests cover two models on one build. Results on GTA V Enhanced are unknown.</p>
+<footer><a href="https://github.com/Egoark-000/GTA-V-O1-Collision-Patcher/blob/main/TESTING.md">Test method</a><a href="https://github.com/Egoark-000/GTA-V-O1-Collision-Patcher/issues/new?template=vehicle.md">Report a result</a><a href="https://egoark-000.github.io/GTA-V-O1-Collision-Patcher/">Open O1 →</a></footer>
+</main></body></html>

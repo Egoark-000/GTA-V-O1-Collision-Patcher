@@ -4,7 +4,16 @@
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; worker-src blob:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; img-src data:">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>O1 Collision Patcher · GTA V Legacy</title>
+<title>O1 Collision Patcher – GTA 5 Legacy Vehicle Explosion Crash Fix</title>
+<meta name="description" content="Does GTA V crash when a modded vehicle explodes? Scan a ZIP or dlc.rpf and rebuild YFT collision tables locally in your browser. Save a separate repaired copy.">
+<link rel="canonical" href="https://egoark-000.github.io/GTA-V-O1-Collision-Patcher/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="O1 Collision Patcher – GTA 5 Legacy Vehicle Explosion Crash Fix">
+<meta property="og:description" content="Does GTA V crash when a modded vehicle explodes? Scan a ZIP or dlc.rpf and rebuild YFT collision tables locally in your browser. Save a separate repaired copy.">
+<meta property="og:url" content="https://egoark-000.github.io/GTA-V-O1-Collision-Patcher/">
+<meta property="og:image" content="https://egoark-000.github.io/GTA-V-O1-Collision-Patcher/assets/preview-en.png">
+<meta property="og:image:alt" content="O1 Collision Patcher 1.4.0 · GTA V Legacy">
+<meta name="twitter:card" content="summary_large_image">
 <style>
 
 :root{color-scheme:light;--text:#142941;--sub:#4c6275;--line:#d7e1e6;--sea:#006e65;--pale:#e7f6f1;--nav:#10283b;--red:#a42e31;--amber:#865108;font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;background:#f3f6f8;color:var(--text)}
@@ -282,6 +291,11 @@ footer.bar{margin-top:20px;padding-top:16px}.actions a{overflow-wrap:anywhere}
       </div>
     </details>
   </section>
+  <nav class="bar" style="margin-top:22px;font-size:14px;font-weight:600">
+    <a lang="en" href="vehicle-explosion-crash/">Why does GTA 5 crash when an add-on vehicle explodes?</a>
+    <a lang="ru" href="ru/vylet-pri-vzryve/">Почему GTA 5 вылетает при взрыве транспорта из мода?</a>
+    <a href="https://github.com/Egoark-000/GTA-V-O1-Collision-Patcher"><span lang="en">GitHub &amp; offline download</span><span lang="ru">GitHub и офлайн-версия</span></a>
+  </nav>
   <footer class="bar"><span>O1 Collision Patcher · 1.4.0</span><span>GTA V Legacy · RPF7 / RSC7</span></footer>
 </main>
 <script id="engine" type="text/plain">'use strict';
@@ -5445,7 +5459,7 @@ async function select(batch){
 }
 function lang(code){
  language=code;document.documentElement.lang=code;
- document.title=t('O1 Collision Patcher · GTA V Legacy','O1 · Исправление коллизий GTA V Legacy');
+ document.title=t('O1 Collision Patcher – GTA 5 Legacy Vehicle Explosion Crash Fix','O1 Collision Patcher — вылет GTA 5 при взрыве транспорта');
  for(const k of ['en','ru'])$(k).setAttribute('aria-pressed',String(code===k));
  render();
 }
