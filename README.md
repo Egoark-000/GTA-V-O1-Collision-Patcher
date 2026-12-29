@@ -1,8 +1,10 @@
-# O1 Collision Patcher
+# O1 Collision Patcher — GTA 5 Legacy vehicle explosion crash fix
 
 **[Open the patcher in your browser](https://egoark-000.github.io/GTA-V-O1-Collision-Patcher/)** · **[Download O1 1.4.0 for offline use](downloads/O1-Collision-Patcher-1.4.0.zip?raw=true)** · [Русская инструкция](README.ru.md) · [Test results](TESTING.md)
 
 If GTA V crashes when a particular add-on vehicle explodes, even though deleting it with a trainer works, try scanning its original files with O1. It checks for empty lists of collision vertex indices in supported YFT models and can rebuild the tables in a separate copy.
+
+[Why does GTA 5 crash when an add-on vehicle explodes?](https://egoark-000.github.io/GTA-V-O1-Collision-Patcher/vehicle-explosion-crash/) See how to test a `dlc.rpf` and compare the results for the Pantsir and KamAZ 6350.
 
 ![O1 Collision Patcher in English](assets/preview-en.png)
 

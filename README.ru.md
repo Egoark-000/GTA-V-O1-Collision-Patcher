@@ -1,8 +1,10 @@
-# O1 Collision Patcher
+# O1 Collision Patcher — исправление вылетов GTA 5 Legacy при взрыве транспорта
 
 **[Открыть патчер в браузере](https://egoark-000.github.io/GTA-V-O1-Collision-Patcher/)** · **[Скачать O1 1.4.0 для работы без интернета](downloads/O1-Collision-Patcher-1.4.0.zip?raw=true)** · [English](README.md) · [Результаты испытаний](TESTING.md)
 
 Если GTA V вылетает при взрыве конкретной модели, а удаление через трейнер проходит нормально, проверьте мод в O1. Патчер ищет пустые списки индексов вершин коллизий в поддерживаемых YFT и может пересобрать таблицы в отдельной копии.
+
+[Что проверить при вылете GTA 5 во время взрыва машины](https://egoark-000.github.io/GTA-V-O1-Collision-Patcher/ru/vylet-pri-vzryve/) · Испытания на «Панцире» и КамАЗе-6350.
 
 ![Окно O1 Collision Patcher на русском языке](assets/preview-ru.png)
 
