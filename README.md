@@ -44,3 +44,7 @@ AI was used extensively to investigate the issue and implement the patcher. Repr
 - [FiveM issue #3401](https://github.com/citizenfx/fivem/issues/3401) discusses the same class of collision data.
 - [CodeWalker collision structures](https://github.com/dexyfex/CodeWalker/blob/master/CodeWalker.Core/GameFiles/Resources/Bounds.cs) provide technical background.
 - [pako](https://github.com/nodeca/pako) by Vitaly Puzrin and Andrei Tuputcyn. The embedded copy includes its license and zlib notices.
+
+## License
+
+O1 Collision Patcher is available under the [MIT License](LICENSE). Keep the copyright and license notices when sharing copies or substantial portions of the code. The bundled pako library retains its own notices. This license does not cover third-party vehicle mods.

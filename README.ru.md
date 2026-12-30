@@ -44,3 +44,7 @@ O1 — рабочее название метода полного пересч�
 - [Обсуждение пустых октантов в FiveM](https://github.com/citizenfx/fivem/issues/3401)
 - [Устройство коллизий в CodeWalker](https://github.com/dexyfex/CodeWalker/blob/master/CodeWalker.Core/GameFiles/Resources/Bounds.cs)
 - [pako](https://github.com/nodeca/pako) — Vitaly Puzrin и Andrei Tuputcyn. Лицензия и уведомления zlib включены во встроенную копию библиотеки.
+
+## Лицензия
+
+O1 Collision Patcher распространяется по [лицензии MIT](LICENSE). При распространении копий или существенных частей кода сохраняйте уведомление об авторских правах и текст лицензии. У встроенной библиотеки pako остаются свои лицензионные уведомления. Лицензия патчера не распространяется на сторонние моды.
